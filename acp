@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Event Example - Hobbies</title>
+    <script>
+        // Page load event
+        window.onload = function() {
+            document.getElementById("message").innerHTML = "Welcome! Click the button to see some hobbies.";
+        };
+
+        // Button click event
+        function showHobbies() {
+            let hobbies = ["Reading 📚", "Playing Games 🎮", "Drawing 🎨", "Sports ⚽", "Music 🎵"];
+            let list = "<ul>";
+
+            for (let i = 0; i < hobbies.length; i++) {
+                list += "<li>" + hobbies[i] + "</li>";
+            }
+
+            list += "</ul>";
+
+            document.getElementById("hobbyList").innerHTML = list;
+        }
+    </script>
+</head>
+<body>
+
+    <h1>Hobbies Event Program</h1>
+
+    <p id="message"></p>
+
+    <button onclick="showHobbies()">Show Hobbies</button>
+
+    <div id="hobbyList"></div>
+
+</body>
+</html>
